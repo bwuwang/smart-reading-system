@@ -1,0 +1,80 @@
+server:
+  port: 8001
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/reading_db
+    username: postgres
+    password: 123456
+    driver-class-name: org.postgresql.Driver
+  servlet:
+    multipart:
+      max-file-size: 100MB
+      max-request-size: 100MB
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:sql/2026-05-05-books-retrieval-index-columns.sql
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+    open-in-view: false
+
+logging:
+  level:
+    org.hibernate.SQL: INFO
+
+book:
+  pipeline:
+    max-chunk-tokens: 1024
+    overlap-tokens: 0
+    retrieval:
+      max-chunk-tokens: 220
+      overlap-tokens: 48
+      min-sentences-per-chunk: 2
+      embedding-batch-size: 32
+
+embedding:
+  vector-dimension: 1024
+  service:
+    enabled: true
+    strict: true
+    url: http://127.0.0.1:8002/api/embed
+    batch-url: http://127.0.0.1:8002/api/embed/batch
+    model: bge-m3
+  local:
+    model: hash-embedding-v1
+    dimension: 1024
+
+# 摘要模型配置
+summary:
+  model:
+    path: D:\\pythonprojects\\smart_reading_system\\summary_model\\models\\final_models\\pegasus_clts_lora_merged
+  python:
+    script:
+      path: D:\\pythonprojects\\smart_reading_system\\summary_pipeline\\api_service.py
+    executable: D:\\Miniconda\\envs\\summary_model\\python.exe
+    timeout:
+      seconds: 1800
+
+# RAG 问答模型配置
+qa:
+  model:
+    root: D:\\pythonprojects\\smart_reading_system\\answer_model\\models\\Bert
+  verification:
+    enabled: false
+    top-k: 20
+    pass-threshold: 0.18
+    fail-threshold: -0.10
+    boost: 0.08
+    penalty: 0.16
+  python:
+    script:
+      path: D:\\pythonprojects\\smart_reading_system\\rag_qa\\qa_service.py
+    executable: D:\\Miniconda\\envs\\reading_system\\python.exe
+  timeout:
+    seconds: 300

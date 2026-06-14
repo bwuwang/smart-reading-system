@@ -1,0 +1,30 @@
+{
+  "alpha_pattern": {},
+  "auto_mapping": null,
+  "base_model_name_or_path": "D:\\pythonprojects\\smart_reading_system\\summary_model\\models\\base_models\\Randeng-Pegasus-523M-Summary-Chinese-V1",
+  "bias": "none",
+  "fan_in_fan_out": false,
+  "inference_mode": true,
+  "init_lora_weights": true,
+  "layers_pattern": null,
+  "layers_to_transform": null,
+  "loftq_config": {},
+  "lora_alpha": 8,
+  "lora_dropout": 0.1,
+  "megatron_config": null,
+  "megatron_core": "megatron.core",
+  "modules_to_save": null,
+  "peft_type": "LORA",
+  "r": 4,
+  "rank_pattern": {},
+  "revision": null,
+  "target_modules": [
+    "q_proj",
+    "v_proj",
+    "out_proj",
+    "fc1",
+    "k_proj",
+    "fc2"
+  ],
+  "task_type": "SEQ_2_SEQ_LM"
+}

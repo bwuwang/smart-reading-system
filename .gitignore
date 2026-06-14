@@ -1,0 +1,131 @@
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+*.egg
+.eggs/
+*.manifest
+*.spec
+.python-version
+
+# ============================================================
+# Conda environment (large, reproducible from environment.yml)
+# ============================================================
+.conda/
+
+# ============================================================
+# Node.js
+# ============================================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ============================================================
+# Java / Maven
+# ============================================================
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.class
+*.jar
+*.war
+
+# ============================================================
+# IDE / Editor
+# ============================================================
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# ============================================================
+# OS generated files
+# ============================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ============================================================
+# Model weights — HUGE files (2 GB+), NOT for git
+# ============================================================
+**/models/**/pytorch_model.bin
+**/models/**/model.safetensors
+**/models/**/optimizer.pt
+**/models/**/rng_state.pth
+**/models/**/scheduler.pt
+**/models/**/training_args.bin
+**/models/**/*.safetensors
+**/models/**/*.bin
+**/models/**/*.ckpt
+**/models/**/*.pt
+**/models/**/*.pth
+**/models/**/*.h5
+**/models/**/*.pb
+**/models/**/*.onnx
+**/models/**/*.onnx_data
+**/models/**/*.msgpack
+**/models/**/*.ot
+**/models/**/.mdl
+**/models/**/.msc
+**/models/**/.mv
+
+# Keep small config/model files
+!**/models/**/config.json
+!**/models/**/tokenizer.json
+!**/models/**/tokenizer_config.json
+!**/models/**/special_tokens_map.json
+!**/models/**/vocab.txt
+!**/models/**/sentencepiece.bpe.model
+!**/models/**/*.py
+
+# ============================================================
+# Training data (large text datasets, 100s of MB)
+# ============================================================
+summary_model/data/
+answer_model/data/
+
+# ============================================================
+# Logs
+# ============================================================
+**/logs/
+*.log
+*.err.log
+
+# ============================================================
+# Thesis / document files (binary, 2-3 MB each)
+# ============================================================
+*.docx
+*.doc
+*.pdf
+
+# ============================================================
+# Frontend build output (built in Docker)
+# ============================================================
+reading-front/dist/
+
+# ============================================================
+# Docker
+# ============================================================
+*.tar
+
+# ============================================================
+# Environment / secrets
+# ============================================================
+.env
+.env.*
+!.env.example
+*.local

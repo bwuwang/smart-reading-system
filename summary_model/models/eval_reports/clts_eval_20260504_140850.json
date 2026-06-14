@@ -1,0 +1,37 @@
+{
+  "report_time": "20260504_140850",
+  "model_dir": "D:\\pythonprojects\\smart_reading_system\\summary_model\\models\\final_models\\pegasus_clts_lora_merged",
+  "dataset_dir": "D:\\pythonprojects\\smart_reading_system\\summary_model\\data\\CLTS+_chunk_relevant",
+  "test_samples": 3000,
+  "max_source_length": 768,
+  "max_target_length": 192,
+  "num_beams": 1,
+  "no_repeat_ngram_size": 3,
+  "rouge": {
+    "rouge1_precision": 0.2308128306878306,
+    "rouge1_recall": 0.22232546508502374,
+    "rouge1_f1": 0.21345047074914453,
+    "rouge2_precision": 0.13259058164058163,
+    "rouge2_recall": 0.12911088864838863,
+    "rouge2_f1": 0.12336631880904333,
+    "rougeL_precision": 0.22822658730158726,
+    "rougeL_recall": 0.21989001534957406,
+    "rougeL_f1": 0.21102106722926112
+  },
+  "bleu": {
+    "bleu1": 0.3448180183273826,
+    "bleu2": 0.25751752449666665,
+    "bleu3": 0.20824314314959066,
+    "bleu4": 0.17493939288846685,
+    "corpus_bleu": 0.17493939288846685
+  },
+  "bertscore": {
+    "precision": 0.7095045447349548,
+    "recall": 0.7017620205879211,
+    "f1": 0.7048935294151306,
+    "model_type": "bert-base-chinese",
+    "lang": "zh",
+    "idf": false,
+    "hash_code": "bert-base-chinese_L8_no-idf_version=0.3.12(hug_trans=4.53.0)"
+  }
+}

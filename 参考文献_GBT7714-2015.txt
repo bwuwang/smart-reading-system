@@ -1,0 +1,38 @@
+[1] DEVLIN J, CHANG M W, LEE K, et al. BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding[C]//Proceedings of NAACL-HLT 2019. Minneapolis: ACL, 2019: 4171-4186.
+[2] VASWANI A, SHAZEER N, PARMAR N, et al. Attention Is All You Need[C]//Advances in Neural Information Processing Systems. Long Beach: NeurIPS, 2017: 5998-6008.
+[3] CUI Y, CHE W, LIU T, et al. Revisiting Pre-Trained Models for Chinese Natural Language Processing[C]//Findings of EMNLP 2020. Online: ACL, 2020: 657-668.
+[4] CUI Y, LIU T, CHE W, et al. A Span-Extraction Dataset for Chinese Machine Reading Comprehension[C]//Proceedings of EMNLP-IJCNLP 2019. Hong Kong: ACL, 2019: 5886-5891.
+[5] LEWIS M, LIU Y, GOYAL N, et al. BART: Denoising Sequence-to-Sequence Pre-training for Natural Language Generation, Translation, and Comprehension[C]//Proceedings of ACL 2020. Online: ACL, 2020: 7871-7880.
+[6] ROBERTSON S, ZARAGOZA H. The Probabilistic Relevance Framework: BM25 and Beyond[J]. Foundations and Trends in Information Retrieval, 2009, 3(4): 333-389.
+[7] JOHNSON J, DOUZE M, JEGOU H. Billion-Scale Similarity Search with GPUs[J]. IEEE Transactions on Big Data, 2021, 7(3): 535-547.
+[8] 尤雨溪. Vue.js设计与实现[M]. 北京: 人民邮电出版社, 2022.
+[9] WALLS C. Spring in Action[M]. 6th ed. Shelter Island: Manning Publications, 2022.
+[10] KARPUKHIN V, OGUZ B, MIN S, et al. Dense Passage Retrieval for Open-Domain Question Answering[C]//Proceedings of EMNLP 2020. Online: ACL, 2020: 6769-6781.
+[11] LIU Y, OTT M, GOYAL N, et al. RoBERTa: A Robustly Optimized BERT Pretraining Approach[EB/OL]. (2019-07-26)[2026-05-10]. https://arxiv.org/abs/1907.11692.
+[12] 周志华. 机器学习[M]. 北京: 清华大学出版社, 2016.
+[13] MANNING C D, RAGHAVAN P, SCHUTZE H. Introduction to Information Retrieval[M]. Cambridge: Cambridge University Press, 2008.
+[14] 李航. 统计学习方法[M]. 2版. 北京: 清华大学出版社, 2019.
+[15] BROWN T B, MANN B, RYDER N, et al. Language Models are Few-Shot Learners[C]//Advances in Neural Information Processing Systems. Online: NeurIPS, 2020: 1877-1901.
+[16] REIMERS N, GUREVYCH I. Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks[C]//Proceedings of EMNLP-IJCNLP 2019. Hong Kong: ACL, 2019: 3982-3992.
+[17] ZHANG J, ZHAO Y, SALEH M, et al. PEGASUS: Pre-training with Extracted Gap-sentences for Abstractive Summarization[C]//Proceedings of the 37th International Conference on Machine Learning. PMLR, 2020: 11328-11339.
+[18] 方卿, 王欣月, 王嘉昀. 智能阅读: 新时代阅读的新趋势[J]. 科技与出版, 2021(5): 12-18.
+[19] 梁建春. 人工智能助力阅读体验: 沉浸式智慧阅读服务模式创新[J]. 新世纪图书馆, 2023(12): 48-55.
+[20] 王翔. 人工智能视域下移动阅读类App研究[D]. 合肥: 安徽大学, 2019.
+[21] 张春英, 兰思武, 李春虎. 基于LCS+LSTM的智能阅读交互系统设计与实现[J]. 华北理工大学学报(自然科学版), 2019, 41(4): 95-102.
+[22] 陈致鹏. 面向小学生阅读理解题型的智能解题系统研究与实现[D]. 哈尔滨: 哈尔滨工业大学, 2016.
+[23] 杜永萍, 赵以梁, 阎婧雅, 等. 基于深度学习的机器阅读理解研究综述[J]. 智能系统学报, 2022, 17(6): 1074-1083.
+[24] 李舟军, 王昌宝. 基于深度学习的机器阅读理解综述[J]. 计算机科学, 2019, 46(7): 7-12.
+[25] 王瑾. 基于深度学习的多段落阅读理解系统的设计与实现[D]. 北京: 北京邮电大学, 2020.
+[26] 王奕昕. 基于智能推荐的检索式问答系统的设计与实现[D]. 北京: 北京邮电大学, 2021.
+[27] 庞士杰. 基于预训练模型的中文文本自动摘要技术研究[D]. 桂林: 桂林电子科技大学, 2024.
+[28] 王炜琦, 姜丹, 曹少中, 等. 面向中文长文本摘要混合模型方法研究[J]. 北京印刷学院学报, 2024, 32(6): 14-21.
+[29] 李鹏博. 基于非对称Transformer模型的中文摘要生成方法研究[D]. 长春: 东北师范大学, 2024.
+[30] 张琪, 范永胜. 基于改进T5 PEGASUS模型的新闻文本摘要生成[J]. 电子科技, 2023, 36(12): 72-78.
+[31] 张航, 吴俊. 基于改进的PEGASUS模型与自适应纠错机制的双阶段文本摘要方法[J]. 计算机工程与科学, 2026, 48(2): 309-318.
+[32] 龙川, 张芹, 谢亮生, 等. 长文本摘要生成: 基于Pegasus模型的STM32论文摘要生成分割策略研究[J]. 电脑与信息技术, 2024, 32(4): 64-66, 90.
+[33] 王强, 卢玲, 王爱娟. LtoG: 局部到全局映射的长文本自动摘要[J]. 重庆理工大学学报(自然科学), 2025, 39(7): 94-101.
+[34] 郭哲, 张智博, 周炜杰, 等. 融合引导注意力的中文长文本摘要生成[J]. 电子学报, 2024, 52(12): 3914-3930.
+[35] 霍智恒, 王俊超, 樊可汗, 等. 基于图卷积神经网络的二阶段长文本自动摘要方法[J]. 中文信息学报, 2026, 40(1): 144-152.
+[36] CHEN J, XIAO S, ZHANG P, et al. BGE M3-Embedding: Multi-Lingual, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation[EB/OL]. (2024-02-05)[2026-05-10]. https://arxiv.org/abs/2402.03216.
+[37] HU E J, SHEN Y, WALLIS P, et al. LoRA: Low-Rank Adaptation of Large Language Models[C]//International Conference on Learning Representations. 2022.
+[38] CORMACK G V, CLARKE C L A, BUTTCHER S. Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods[C]//Proceedings of SIGIR 2009. New York: ACM, 2009: 758-759.

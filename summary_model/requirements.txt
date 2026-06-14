@@ -1,0 +1,18 @@
+--extra-index-url https://download.pytorch.org/whl/cu129
+torch==2.8.0+cu129
+transformers==4.53.0
+tokenizers
+huggingface-hub
+datasets==4.5.0
+peft==0.7.1
+accelerate==0.25.0
+modelscope==1.36.0
+rouge-score==0.1.2
+bert-score==0.3.13
+tqdm==4.67.3
+numpy==1.24.3
+jieba==0.42.1
+sentencepiece==0.1.99
+protobuf==3.20.0
+safetensors==0.7.0
+ 
