@@ -1,0 +1,83 @@
+# ============================================================
+# Smart Reading System — Docker Compose Orchestration
+# ============================================================
+
+services:
+  # ---- PostgreSQL with pgvector ----
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: smartreading-postgres
+    environment:
+      POSTGRES_DB: reading_db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 123456
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      # Init SQL scripts will be auto-executed by Spring Boot JPA
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d reading_db"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+    networks:
+      - smartreading-net
+
+  # ---- Spring Boot Backend ----
+  backend:
+    build: ./reading-system-spring
+    container_name: smartreading-backend
+    ports:
+      - "8001:8001"
+    environment:
+      # Override database host for Docker networking
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/reading_db
+      SPRING_DATASOURCE_USERNAME: postgres
+      SPRING_DATASOURCE_PASSWORD: 123456
+      # Embedding service URL
+      EMBEDDING_SERVICE_URL: http://embedding:8002/api/embed
+      EMBEDDING_SERVICE_BATCH_URL: http://embedding:8002/api/embed/batch
+      # Java options
+      JAVA_OPTS: "-Xms256m -Xmx1024m"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - smartreading-net
+
+  # ---- Embedding Service (BGE-M3) ----
+  embedding:
+    build: ./semantic_retrieval
+    container_name: smartreading-embedding
+    ports:
+      - "8002:8002"
+    volumes:
+      # Mount model files from host (if models exist locally)
+      - ./semantic_retrieval/models:/app/models:ro
+    restart: unless-stopped
+    networks:
+      - smartreading-net
+
+  # ---- Vue Frontend (Nginx) ----
+  frontend:
+    build: ./reading-front
+    container_name: smartreading-frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+      - embedding
+    restart: unless-stopped
+    networks:
+      - smartreading-net
+
+volumes:
+  pgdata:
+    driver: local
+
+networks:
+  smartreading-net:
+    driver: bridge
